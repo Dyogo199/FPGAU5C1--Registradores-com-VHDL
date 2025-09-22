@@ -1,0 +1,7 @@
+v 4
+file . "registrador8_tb.v" "b4320cb3d2e8f69dcfe66fd74861435b1e88bed0" "20250922140625.389":
+  entity tb_registrador8 at 1( 0) + 0 on 13;
+  architecture sim of tb_registrador8 at 7( 89) + 0 on 14;
+file . "registrador8.v" "b6299ecc546081218f24996f2cf7dc5e75896e2f" "20250922140625.343":
+  entity registrador8 at 1( 0) + 0 on 11;
+  architecture behavioral of registrador8 at 12( 231) + 0 on 12;
