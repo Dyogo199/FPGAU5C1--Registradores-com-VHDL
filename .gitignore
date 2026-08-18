@@ -1,0 +1,7 @@
+# GHDL / simulation artifacts
+work-obj*.cf
+*.ghw
+*.vcd
+
+# Generic build outputs
+build/
